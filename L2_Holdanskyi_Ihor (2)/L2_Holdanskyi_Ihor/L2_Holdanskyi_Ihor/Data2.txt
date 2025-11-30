@@ -1,0 +1,9 @@
+﻿Jewel Emporium
+456 Precious Avenue, Townsville
+555-987-6543
+C; Gemcraft; Silver Chain; Silver; 6,3; 18; 80; 14
+R; Creations; Gold Ring; Gold; 4,7; 14; 150; 2
+E; Jewelry; Gold Earrings; Silver; 3,5; 925; 125; Circle
+E; Croops; Earrings Icicles; Silver; 5,5; 92; 92; Ellipse
+R; Jewejt; Infinity ring; Titan; 10,3; 26; 250; 5
+C; Gemcraft; Long Chain; Platium; 9,5; 19; 35; 20

@@ -1,0 +1,9 @@
+﻿Gem Palace
+123 Gemstone Street, Cityville
+555-123-4567
+R; Jewelers; Gold Ring; Gold; 5,2; 18; 180; 3
+C; Giums; Platium Chain; Platinum; 8,1; 50; 200; 12
+E; Giums; Earrings Spider; Gold; 5,9; 92; 70; Square
+R; Jewejt; Infinity ring; Titan; 10,3; 26; 250; 5
+R; Planga; Ring of War; Silver; 3,5; 8; 150; 3
+E; Jewelry; Gold Earrings; Silver; 3,5; 925; 125; Circle

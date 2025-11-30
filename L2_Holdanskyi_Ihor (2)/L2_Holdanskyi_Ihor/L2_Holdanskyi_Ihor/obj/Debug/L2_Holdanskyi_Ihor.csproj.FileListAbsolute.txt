@@ -1,0 +1,12 @@
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\obj\Debug\L2_Holdanskyi_Ihor.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\obj\Debug\L2_Holdanskyi_Ihor.Properties.Resources.resources
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\obj\Debug\L2_Holdanskyi_Ihor.csproj.GenerateResource.cache
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\obj\Debug\L2_Holdanskyi_Ihor.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\bin\Debug\L2_Holdanskyi_Ihor.exe.config
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\bin\Debug\L2_Holdanskyi_Ihor.exe
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\bin\Debug\L2_Holdanskyi_Ihor.pdb
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\obj\Debug\L2_Holdanskyi_Ihor.exe
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\obj\Debug\L2_Holdanskyi_Ihor.pdb
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\obj\Debug\L2_Holdanskyi_Ihor.Main.resources
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\bin\Debug\Data1.txt
+C:\Users\admin\OneDrive - Kaunas University of Technology\OOP_2\L2_Holdanskyi_Ihor\L2_Holdanskyi_Ihor\bin\Debug\Data2.txt
